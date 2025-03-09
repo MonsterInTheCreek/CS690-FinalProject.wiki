@@ -16,32 +16,32 @@ Sam sighs, thinking about how they clean only when things look messy. “I shoul
 Track cleaning state over time, with scheduled reminders to cleaning tasks including purchase of supplies.
 
 ## Use Cases
-* UC-01: Update cleaning state [higher priorities]
-* UC-02: Review cleaning state [mid priorities]
-* UC-03: Inventory supply tasks [lower priorities]
+* UC-01: Update cleaning state 🔴 [higher priorities]
+* UC-02: Review cleaning state 🟡 [mid priorities]
+* UC-03: Inventory supply tasks 🟢 [lower priorities]
 
 ## Functional Requirements
 * UC-01: Update cleaning state
-    * FR-01: Add a task (with frequency & start date) [high priority]
-    * FR-02: Remove a task [high priority]
-    * FR-03: Update an existing task (change frequency & next occurence, ie postpone) [medium priority]
-    * FR-04: Complete a task [high priority]
+    * FR-01: Add a task (with frequency & start date) 🔴 [high priority]
+    * FR-02: Remove a task 🔴 [high priority]
+    * FR-03: Update an existing task (change frequency & next occurence, ie postpone) 🟡 [medium priority]
+    * FR-04: Complete a task 🔴 [high priority]
 * UC-02: Review cleaning state
-    * FR-05: Display tasks for today [high priority]
-    * FR-06: Display future tasks by date [medium priority]
-    * FR-07: Display historic tasks by date [low priority]
+    * FR-05: Display tasks for today 🔴 [high priority]
+    * FR-06: Display future tasks by date 🟡 [medium priority]
+    * FR-07: Display historic tasks by date 🟢 [low priority]
 * UC-03: Inventory supply tasks
-    * FR-08: Add an inventory supply (with amount status) [low priority]
-    * FR-09: Remove an inventory supply [low priority]
-    * FR-10: Update inventory supply amount status (both independent and invoked from FR-04) [low priority]
-    * FR-11: Display current inventory supply amounts [low priority]
-    * FR-12: Display inventory supplies at low/out status [low priority]
+    * FR-08: Add an inventory supply (with amount status) 🟢 [low priority]
+    * FR-09: Remove an inventory supply 🟢 [low priority]
+    * FR-10: Update inventory supply amount status (both independent and invoked from FR-04) 🟢 [low priority]
+    * FR-11: Display current inventory supply amounts 🟢 [low priority]
+    * FR-12: Display inventory supplies at low/out status 🟢 [low priority]
 
 ## Non-Functional Requirements
-* ROB-01: System shall be designed such that user cannot return error state. [high priority]
-* ROB-02: System not dependent on user completing task on stated date.  (Early and late completion should be valid). [medium priority]
-* USE-01: System shall provide consistent and attractive user interface. [medium priority]
-* USE-02: Global to-do visibility maintained, not dependent of which sub-system currently visible. [low priority]
+* ROB-01: System shall be designed such that user cannot return error state. 🔴 [high priority]
+* ROB-02: System not dependent on user completing task on stated date.  (Early and late completion should be valid). 🟡 [medium priority]
+* USE-01: System shall provide consistent and attractive user interface. 🟡 [medium priority]
+* USE-02: Global to-do visibility maintained, not dependent of which sub-system currently visible. 🟢 [low priority]
 
 ## Constraints
 Project must be completed in .NET 8 using CLI as interface.
