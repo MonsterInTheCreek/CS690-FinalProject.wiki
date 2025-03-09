@@ -15,16 +15,22 @@ Sam sighs, thinking about how they clean only when things look messy. “I shoul
 ## Business Requirement
 Track cleaning state over time, with scheduled reminders to cleaning tasks including purchase of supplies.
 
-## Use Cases - [placeholder]
+## Use Cases
+[placeholder]
 
-## Functional Requirements, and priorities - [placeholder]
+## Functional Requirements, and priorities
+[placeholder]
 
-## Non-Functional Requirements, and priorities - [placeholder]
+## Non-Functional Requirements, and priorities
+[placeholder]
 
-## Constraints - [placeholder]
+## Constraints
+Project must be completed in .NET 8 using CLI as interface.
 
-## UI Prototype - [placeholder]
+## UI Prototype
+[placeholder]
 
-## Stretch goals - [placeholder]
+## Stretch goals
+[placeholder]
 Most or all of these may be out of scope for this project, but I may try some if I have time.
 
