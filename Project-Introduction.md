@@ -24,7 +24,7 @@ Track cleaning state over time, with scheduled reminders to cleaning tasks inclu
 * UC-01: Update cleaning state
     * FR-01: Add a task (with frequency & start date) 🔴 [high priority]
     * FR-02: Remove a task 🔴 [high priority]
-    * FR-03: Update an existing task (change frequency & next occurence, ie postpone) 🟡 [medium priority]
+    * FR-03: Update an existing task (change frequency & next occurrence, ie postpone) 🟡 [medium priority]
     * FR-04: Complete a task 🔴 [high priority]
 * UC-02: Review cleaning state
     * FR-05: Display tasks for today 🔴 [high priority]
