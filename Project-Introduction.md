@@ -16,34 +16,34 @@ Sam sighs, thinking about how they clean only when things look messy. “I shoul
 Track cleaning state over time, with scheduled reminders to cleaning tasks including purchase of supplies.
 
 ## Use Cases
-* UC-01: Update cleaning state 🔴 [higher priorities]
-* UC-02: Review cleaning state 🟡 [mid priorities]
-* UC-03: Inventory supply tasks 🟢 [lower priorities]
+* [UC-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22UC01%3A%20Update%22): Update cleaning state
+* [UC-02](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22UC02%3A%20Review%22): Review cleaning state
+* [UC-03](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22UC03%3A%20Inventory%22): Inventory supply tasks
 
 ## Functional Requirements
 * UC-01: Update cleaning state
-    * FR-01: Add a task (with frequency & start date) 🔴 [high priority]
-    * FR-02: Remove a task 🔴 [high priority]
-    * FR-03: Update an existing task (change frequency & next occurrence, ie postpone) 🟡 [medium priority]
-    * FR-04: Complete a task 🔴 [high priority]
+    * [FR-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/1): Add a task (with frequency & start date) 🔴 [high priority]
+    * [FR-02](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/2): Remove a task 🔴 [high priority]
+    * [FR-03](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/3): Update an existing task (change frequency & next occurrence, ie postpone) 🟡 [medium priority]
+    * [FR-04](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/4): Complete a task 🔴 [high priority]
 * UC-02: Review cleaning state
-    * FR-05: Display tasks for today 🔴 [high priority]
-    * FR-06: Display future tasks by date 🟡 [medium priority]
-    * FR-07: Display historic tasks by date 🟢 [low priority]
+    * [FR-05](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/5): Display tasks for today 🔴 [high priority]
+    * [FR-06](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/6): Display future tasks by date 🟡 [medium priority]
+    * [FR-07](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/7): Display historic tasks by date 🟢 [low priority]
 * UC-03: Inventory supply tasks
-    * FR-08: Add an inventory supply (with amount status) 🟢 [low priority]
-    * FR-09: Remove an inventory supply 🟢 [low priority]
-    * FR-10: Update inventory supply amount status (both independent and invoked from FR-04) 🟢 [low priority]
-    * FR-11: Display current inventory supply amounts 🟢 [low priority]
-    * FR-12: Display inventory supplies at low/out status 🟢 [low priority]
+    * [FR-08](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/8): Add an inventory supply (with amount status) 🟢 [low priority]
+    * [FR-09](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/9): Remove an inventory supply 🟢 [low priority]
+    * [FR-10](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/10): Update inventory supply amount status (both independent and invoked from FR-04) 🟢 [low priority]
+    * [FR-11](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/11): Display current inventory supply amounts 🟢 [low priority]
+    * [FR-12](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/12): Display inventory supplies at low/out status 🟢 [low priority]
 
 ## Non-Functional Requirements
-* ROB-01: System shall be designed such that user cannot return error state. 🔴 [high priority]
-* ROB-02: System not dependent on user completing task on stated date.  (Early and late completion should be valid). 🟡 [medium priority]
-* USE-01: System shall provide consistent and attractive user interface. 🟡 [medium priority]
-* USE-02: Global to-do visibility maintained, not dependent of which sub-system currently visible. 🟢 [low priority]
-* QA-01: Use CI/CD automated unit testing prior to PR / branch merge 🟡 [medium priority]
-* POR-01: Releases to function cross-platform (excluding mobile: iOS/Android) 🔴 [high priority]
+* [ROB-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/13): System shall be designed such that user cannot return error state. 🔴 [high priority]
+* [ROB-02](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/14): System not dependent on user completing task on stated date.  (Early and late completion should be valid). 🟡 [medium priority]
+* [USE-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/15): System shall provide consistent and attractive user interface. 🟡 [medium priority]
+* [USE-02](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/16): Global to-do visibility maintained, not dependent of which sub-system currently visible. 🟢 [low priority]
+* [QA-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/17): Use CI/CD automated unit testing prior to PR / branch merge 🟡 [medium priority]
+* [POR-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/18): Releases to function cross-platform (excluding mobile: iOS/Android) 🔴 [high priority]
 
 ## Constraints
 Project must be completed in .NET 8 using CLI as interface.
