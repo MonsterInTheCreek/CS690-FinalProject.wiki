@@ -42,6 +42,7 @@ Track cleaning state over time, with scheduled reminders to cleaning tasks inclu
 * ROB-02: System not dependent on user completing task on stated date.  (Early and late completion should be valid). 🟡 [medium priority]
 * USE-01: System shall provide consistent and attractive user interface. 🟡 [medium priority]
 * USE-02: Global to-do visibility maintained, not dependent of which sub-system currently visible. 🟢 [low priority]
+* QA-01: Use CI/CD automated unit testing prior to PR / branch merge 🟡 [medium priority]
 
 ## Constraints
 Project must be completed in .NET 8 using CLI as interface.
