@@ -49,7 +49,10 @@ Track cleaning state over time, with scheduled reminders to cleaning tasks inclu
 Project must be completed in .NET 8 using CLI as interface.
 
 ## UI Prototypes
-[placeholder]
+* Non-exhaustive concept images below to show general interface and workflow.  Hope to leverage Spectre Console to be able to provide consistent tablet/mobile-like interface.  Data entry aspect may be challenging, may need to use traditional CLI.
+* Goal is to provide a reminder mechanism to user, NOT lock them into completing on specific dates.  Want to encourage user to complete tasks early.  Main interface will displays tasks for today and near future, but it is their decision which to complete.
+
+![UI Prototyped workflows](https://github.com/user-attachments/assets/c20ed67a-0af4-4666-b886-4547aaa0d3de)
 
 ## Future Enhancements (Out-of-Scope)
 Most or all of these may be out of scope for this project.
