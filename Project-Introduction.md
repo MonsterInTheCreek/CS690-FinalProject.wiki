@@ -43,7 +43,7 @@ Track cleaning state over time, with scheduled reminders to cleaning tasks inclu
 * USE-01: System shall provide consistent and attractive user interface. 🟡 [medium priority]
 * USE-02: Global to-do visibility maintained, not dependent of which sub-system currently visible. 🟢 [low priority]
 * QA-01: Use CI/CD automated unit testing prior to PR / branch merge 🟡 [medium priority]
-* POR-01: Releases to function cross-platform (excluding mobile: iOS/Android)
+* POR-01: Releases to function cross-platform (excluding mobile: iOS/Android) 🔴 [high priority]
 
 ## Constraints
 Project must be completed in .NET 8 using CLI as interface.
