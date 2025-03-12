@@ -41,7 +41,7 @@ Relative priority key: 🔴 -> high priority, 🟡 -> medium priority, 🟢 -> l
     * [FR-11](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/11): Display current inventory supply amounts 🟢
     * [FR-12](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/12): Low/out status invoke FR-01, repurchase as cleaning task 🟢
 
-## Non-Functional Requirements - Global
+## Non-Functional Requirements - [Global](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Global%20NFR%22)
 These NFR not tied to specific Use Case:
 * [ROB-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/13): System shall be designed such that user cannot return error state. 🔴
 * [USE-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/15): System shall provide consistent and attractive user interface. 🟡
@@ -68,4 +68,4 @@ Most or all of these may be out of scope for this project.
     * FE-07: Allow for multiple users, each using own Auth and individual user state
 * FE-08: Track supply inventory by "freshness date" or similar
 * FE-09: Package for use on mobile devices; may or may not require full GUI instead of CLI
-* FE-10: Upgrade FR-12 to add visual representation with scaled shading of days since last cleaning
+* FE-10: Upgrade FR-13 to add visual representation with scaled shading of days since last cleaning
