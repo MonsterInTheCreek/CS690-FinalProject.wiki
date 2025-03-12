@@ -41,7 +41,8 @@ Relative priority key: 🔴 -> high priority, 🟡 -> medium priority, 🟢 -> l
     * [FR-11](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/11): Display current inventory supply amounts 🟢
     * [FR-12](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/12): Low/out status invoke FR-01, repurchase as cleaning task 🟢
 
-## Non-Functional Requirements - Global (not tied to specific Use Case)
+## Non-Functional Requirements - Global
+These NFR not tied to specific Use Case:
 * [ROB-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/13): System shall be designed such that user cannot return error state. 🔴
 * [USE-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/15): System shall provide consistent and attractive user interface. 🟡
 * [QA-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/17): Use CI/CD automated unit testing prior to PR / branch merge 🟡
