@@ -22,19 +22,19 @@ Provide a framework for user to track cleaning state over time, with due dates, 
 
 ## Functional Requirements
 Relative priority key: 🔴 -> high priority, 🟡 -> medium priority, 🟢 -> low priority
-* UC-01: Update cleaning state
+* UC-01: Update cleaning tasks
     * [FR-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/1): Add a task (with frequency & start date) 🔴
     * [FR-02](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/2): Remove a task 🔴
     * [FR-03](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/3): Update an existing task (change frequency & next occurrence, ie postpone) 🟡
     * [FR-04](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/4): Complete a task 🔴
     * [ROB-02](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/14): System not dependent on user completing task on stated date.  (Early and late completion should be valid). 🟡
-* UC-02: Review cleaning state
+* UC-02: Review cleaning tasks
     * [FR-05](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/5): Display tasks for today 🔴
     * [FR-06](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/6): Display future tasks by date 🟡
     * [FR-07](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/7): ~~Display historic tasks by date 🟢~~ [Superseded by FR-13]
     * [FR-13](): Display current days since last cleaning of each task 🟡
     * [USE-02](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/16): Global to-do visibility maintained, not dependent of which sub-system currently visible. 🟢
-* UC-03: Track inventory state
+* UC-03: Track inventory status
     * [FR-08](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/8): Add an inventory supply (with amount status) 🟢
     * [FR-09](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/9): Remove an inventory supply 🟢
     * [FR-10](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/10): Update inventory supply amount status (both independent and invoked from FR-04) 🟢
