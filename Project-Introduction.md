@@ -31,7 +31,7 @@ Relative priority key: 🔴 -> high priority, 🟡 -> medium priority, 🟢 -> l
 * UC-02: Review cleaning state
     * [FR-05](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/5): Display tasks for today 🔴
     * [FR-06](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/6): Display future tasks by date 🟡
-    * [FR-07](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/7): Display historic tasks by date 🟢
+    * [FR-07](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/7): ~~Display historic tasks by date 🟢~~ [Superseded by FR-13]
     * [FR-13](): Display current days since last cleaning of each task 🟡
     * [USE-02](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/16): Global to-do visibility maintained, not dependent of which sub-system currently visible. 🟢
 * UC-03: Track inventory state
