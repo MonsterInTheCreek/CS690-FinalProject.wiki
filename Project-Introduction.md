@@ -13,12 +13,12 @@ Sam sighs, thinking about how they clean only when things look messy. “I shoul
 **Evening:**  Back home, Sam looks around at the messy kitchen and piles of clutter. There’s no rhyme or reason to what gets cleaned when, and it feels overwhelming. “If only there were an easy way to organize this,” Sam mutters, opening a box of new sponges.
 
 ## Business Requirement
-Track cleaning state over time with scheduled reminders to cleaning tasks, including state of and purchase of supplies.
+Provide a framework for user to track cleaning state over time, with due dates, as well as state of cleaning supplies and their purchase.
 
 ## Use Cases
-* [UC-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22UC01%3A%20Update%22): Update cleaning state
-* [UC-02](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22UC02%3A%20Review%22): Review cleaning state
-* [UC-03](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22UC03%3A%20Inventory%22): Track inventory state
+* [UC-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22UC01%3A%20Update%22): Update cleaning tasks (state)
+* [UC-02](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22UC02%3A%20Review%22): Review cleaning tasks (state)
+* [UC-03](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22UC03%3A%20Inventory%22): Track inventory status (state)
 
 ## Functional Requirements
 Relative priority key: 🔴 -> high priority, 🟡 -> medium priority, 🟢 -> low priority
@@ -50,12 +50,6 @@ These NFR not tied to specific Use Case:
 
 ## Constraints
 Project must be completed in .NET 8 using CLI as interface.
-
-## UI Prototypes
-* Non-exhaustive concept images below to show general interface and workflow.  Hope to leverage Spectre Console to be able to provide consistent tablet/mobile-like interface.  Data entry aspect may be challenging, may need to use traditional CLI.
-* Goal is to provide a reminder mechanism to user, NOT lock them into completing on specific dates.  Want to encourage user to complete tasks early.  Main interface will displays tasks for today and near future, but it is their decision which to complete.
-
-![UI Prototyped workflows](https://github.com/user-attachments/assets/c20ed67a-0af4-4666-b886-4547aaa0d3de)
 
 ## Future Enhancements (Out-of-Scope)
 Most or all of these may be out of scope for this project.
