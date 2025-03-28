@@ -47,6 +47,7 @@ These NFR not tied to specific Use Case:
 * [USE-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/15): System shall provide consistent and attractive user interface. 🟡
 * [QA-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/17): Use CI/CD automated unit testing prior to PR / branch merge 🟡
 * [POR-01](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/18): Releases to function cross-platform (excluding mobile: iOS/Android) 🔴
+* [USE-03](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/20): User shall be able to Quit gracefully from all menus 🟡
 
 ## Constraints
 Project must be completed in .NET 8 using CLI as interface.
