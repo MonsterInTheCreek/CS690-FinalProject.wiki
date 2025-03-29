@@ -7,3 +7,5 @@ Welcome to the CS690-FinalProject wiki!
 [Activity Diagrams](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Activity-Diagram-%E2%80%90-Full)
 
 [Functional and Non-Functional Requirements](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues)
+
+[User Interface Design and Workflows](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/User-Interface-Design)
