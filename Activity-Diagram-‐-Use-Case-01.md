@@ -1,4 +1,4 @@
-##Activity Diagram, filtered to Use Case 01
+## Activity Diagram, filtered to Use Case 01
 
 FR-14 and FR-15 identified and added late after diagram was otherwise complete.  Assume that their CRUD (Create/Read/Update/Delete) interface is similar to other design like Adding and Updating Tasks, albeit more simplistic given their limited nature.
 
