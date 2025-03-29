@@ -27,6 +27,8 @@ Relative priority key: 🔴 -> high priority, 🟡 -> medium priority, 🟢 -> l
     * [FR-02](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/2): Remove a task 🔴
     * [FR-03](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/3): Update an existing task (change frequency & next occurrence, ie postpone) 🟡
     * [FR-04](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/4): Complete a task 🔴
+    * [FR-14](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/21): CRUD Targets 🔴
+    * [FR-15](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/22): CRUD Actions 🔴
     * [ROB-02](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/14): System not dependent on user completing task on stated date.  (Early and late completion should be valid). 🟡
 * UC-02: Review cleaning tasks
     * [FR-05](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues/5): Display tasks for today 🔴
