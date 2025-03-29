@@ -4,7 +4,7 @@ Welcome to the CS690-FinalProject wiki!
 
 [Domain Model](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Domain-Model)
 
-[Activity Diagrams](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Activity-Diagram-%E2%80%90-Full)
+[Activity Diagrams](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Activity-Diagrams)
 
 [Functional and Non-Functional Requirements](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues)
 
