@@ -9,3 +9,5 @@ Welcome to the CS690-FinalProject wiki!
 [Functional and Non-Functional Requirements](https://github.com/MonsterInTheCreek/CS690-FinalProject/issues)
 
 [User Interface Design and Workflows](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/User-Interface-Design)
+
+[Architecture](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Architecture)
