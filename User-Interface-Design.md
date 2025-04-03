@@ -1,1 +1,3 @@
-![UI Design Full](https://github.com/user-attachments/assets/e602d956-4b94-456d-86dc-ea4601a2ed02)
+![UI Design Full](https://github.com/user-attachments/assets/0497f4b5-1589-47ad-986d-a93be208ff1a)
+
+* Shout out to Russ M who suggested I leverage color of text (which we can do in Spectre Console).  I upgraded UI to now use consistent color to denote today's date and today's tasks.  Also made screens that are scroll windows have color making this more obvious, as opposed to data entry screens which do not have color in primary interface.
