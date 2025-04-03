@@ -2,6 +2,8 @@ Welcome to the CS690-FinalProject wiki!
 
 [Project Introduction](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Project-Introduction)
 
+[Prototype](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Prototype)
+
 [Domain Model](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Domain-Model)
 
 [Activity Diagrams](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Activity-Diagrams)
