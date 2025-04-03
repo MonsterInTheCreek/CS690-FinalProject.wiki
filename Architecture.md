@@ -15,7 +15,7 @@
 **Full transparency**: Unlike domain model, UI models, and activity diagrams which feel largely finished and accurate, the above may evolve still as project enters code writing phases.  I will continue to update Architecture as this project evolves.
 
 **Limitations**:
-* Scope is for single user.
 * Monolithic (not microservices) model.  Microservices model with RESTful API is attractive, but outside current scope.
 * Using a database to store is attractive, but outside current scope, not necessary at this scale.
+* At scale would need to add some form of Auth and user data storage, but that's outside scope.  App is designed for single user.
 * Old Tasks log file currently does not have a use, however seems like good data to store for future expansion.
