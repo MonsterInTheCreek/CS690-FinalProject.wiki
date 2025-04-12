@@ -1,7 +1,7 @@
 ## Deployment Overview
 * Works on all major operating systems (Windows, Mac, Linux).
 * The target environment must have the [.NET 8.0 runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) installed.  
-* See here for Use Instructions.
+* See [Use Instructions](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Use-Instructions)
 
 ## Setup Instructions
 * Download copy of [current release](https://github.com/MonsterInTheCreek/CS690-FinalProject/releases/download/v1.0.0/CS690_DavidTurner_TasksApp.zip).
@@ -14,4 +14,4 @@
 To launch, use CLI command "dotnet Tasks.dll".
 * Note that launching via the Tasks short-cut from inside the deployment dir is not guaranteed to work.
 * Please launch via CLI command above.
-* See here for Use Instructions.
+* See [Use Instructions](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Use-Instructions)
