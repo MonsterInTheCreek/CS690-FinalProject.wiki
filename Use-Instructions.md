@@ -2,25 +2,29 @@
 * Recall from the [Deployment Instructions](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Deployment-Instructions) to launch via CLI command "dotnet Tasks.dll"
 * At first launch, a version page displays current version and current known limitations:
 
-![Screenshot 2025-04-12 at 11 03 42 AM](https://github.com/user-attachments/assets/cd63fe01-fbdf-44a3-b527-97bcb5165cd2)
-* The targets and actions UI, while you can add elements successfully, you cannot yet remove items, and these are not used in new task generation.
-* Likewise, the lower priority supplies workflow hasn't been implemented yet.
+## Launch screen
+States version, and current known limitations
 
-## App entry point
-* To interface, simply type the commands as displayed and press enter.  The deeper interface commands will always quit back to this entry point.
-* Notice that due tasks are listed here.
+![Screenshot 2025-04-14 at 9 06 48 PM](https://github.com/user-attachments/assets/fe206b3a-ed4a-4485-ae1f-1ff22b1dc35e)
 
-![Screenshot 2025-04-12 at 11 03 59 AM](https://github.com/user-attachments/assets/ce020179-57d2-4abe-a6ab-bbdbd8f4242c)
+## App Entry Point
+See the tasks that are due today listed at top.  Scroll through options:
 
-## Adding a task
-* From entry point, type "tasks" and press enter.  This will allow you to view current tasks and add new tasks.
-* The task "action" is the verb, ie clean.
-* The task "target" is the noun, ie bathroom.
-* Schedule date of first completion of the task, ie 04/12/25
-* Frequency is how often the task will need to reoccur, in days
+![Screenshot 2025-04-14 at 9 07 00 PM](https://github.com/user-attachments/assets/5f6397b1-3fb7-4acb-bd9d-3bee23bba238)
 
-## Completing a task
-* Type "complete" and press enter to change to task completion screen
-* Tasks due date is not absolute.  User may complete tasks early if they wish.
-* Select a task to complete by number.  This will then reschedule the new due date of this task by today's date + frequency value.
+## Review current tasks
+See the list of currently scheduled tasks.  This list denotes the Action, the Target, next scheduled date, and how often the task reoccurs.
 
+![Screenshot 2025-04-14 at 9 09 10 PM](https://github.com/user-attachments/assets/674c7d34-9eb0-442f-915d-491caf731883)
+
+## Add a new task
+See example below.
+
+![Screenshot 2025-04-14 at 9 09 46 PM](https://github.com/user-attachments/assets/028a0233-0a8b-4fcc-9bf1-646d4d915bd8)
+
+## Complete a task
+Choose from the list by number.  Completing a task will automatically reschedule it the frequency value days into the future from today's date.
+
+![Screenshot 2025-04-14 at 9 07 20 PM](https://github.com/user-attachments/assets/7bf618f1-f21f-4f51-8bef-41e0ea91dc2e)
+
+As mentioned in the initial launch screen, Target and Action are limited in use currently, and Supplies hasn't been implemented yet.
