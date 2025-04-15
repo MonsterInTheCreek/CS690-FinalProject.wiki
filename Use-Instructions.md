@@ -7,7 +7,7 @@ States version, and current known limitations
 
 ![Screenshot 2025-04-14 at 9 06 48 PM](https://github.com/user-attachments/assets/fe206b3a-ed4a-4485-ae1f-1ff22b1dc35e)
 
-## App Entry Point
+## App entry point
 See the tasks that are due today listed at top.  Scroll through options:
 
 ![Screenshot 2025-04-14 at 9 07 00 PM](https://github.com/user-attachments/assets/5f6397b1-3fb7-4acb-bd9d-3bee23bba238)
