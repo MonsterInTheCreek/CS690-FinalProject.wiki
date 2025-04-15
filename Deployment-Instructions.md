@@ -4,7 +4,7 @@
 * See [Use Instructions](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Use-Instructions)
 
 ## Setup Instructions
-* Download copy of [current release](https://github.com/MonsterInTheCreek/CS690-FinalProject/releases/download/v1.0.0/CS690_DavidTurner_TasksApp.zip).
+* Download copy of [current release](https://github.com/MonsterInTheCreek/CS690-FinalProject/releases/download/v1.0.1/CS690_DavidTurner_Tasks.zip)
 * Copy CS690_DavidTurner_TasksApp.zip file to deployment path on host device
 * Unzip the file using method of your choosing.  Varies by operating system, but generally either:
     * Double-click or right-click file and choose Extract All, or similar
