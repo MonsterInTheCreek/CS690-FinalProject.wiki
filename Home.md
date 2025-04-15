@@ -13,3 +13,7 @@ Welcome to the CS690-FinalProject wiki!
 [User Interface Design and Workflows](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/User-Interface-Design)
 
 [Architecture](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Architecture)
+
+[Deployment Instructions](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Deployment-Instructions)
+
+[App Use Instructions](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Use-Instructions)
