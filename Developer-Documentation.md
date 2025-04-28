@@ -1,15 +1,20 @@
 ## Introduction
 Thank you for your interest in sharing development of this Task App!
+
 App written by David Turner as part of Ball State University CS 690, Spring 2025.
+
 Development primarily occurred locally on my Mac using Jetbrains Rider.
 
 ## Project Overview
 The project is written in C# using the .NET 8.0 framework.  It should run well on any system with the .NET runtime.
+
 The app is fairly simple and straightforward task tracking application, intended for use in cleaning domain.  You are welcome to use it for any task that follows the use case of Action (verb) Target (noun), such as "clean bathroom".
 
 ## Local Development
 To get started with local development, please fork this repo to your computer.
+
 You will of course need the .NET 8.0 framework installed.  Please install from [here](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+
 The app uses the Spectre Console.  Please install from [here](https://spectreconsole.net/quick-start).
 
 ## Protected Main Branch
