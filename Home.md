@@ -16,4 +16,5 @@ Welcome to the CS690-FinalProject wiki!
 
 [Deployment Instructions](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Deployment-Instructions)
 
+[Developer Documentation](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Developer-Documentation)
 [App Use Instructions](https://github.com/MonsterInTheCreek/CS690-FinalProject/wiki/Use-Instructions)
